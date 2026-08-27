@@ -1,3 +1,5 @@
+(written @ v1.2.7)
+
 displays a blank rectangle with text in places where you call `!debug whatever`, the size of the default background image.
 
 recommend commenting out all of this before release, just in case.
