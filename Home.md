@@ -1,0 +1,1 @@
+this wiki / cookbook is an assortment of hacks and stuff. this way the engine stays lean + weird extra code can be messier. everything here is very much "as is". it worked on the project i used it for, it'll probably work for you, but you're also kinda on your own.
