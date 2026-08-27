@@ -1,3 +1,5 @@
+(written @ v1.2.7)
+
 this one's particularly hacky, and is not a traditional fade like you'd use in renpy:
 
 - it's meant to fade out a track and then fade it back in later, _without pausing_
