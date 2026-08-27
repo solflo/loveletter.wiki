@@ -29,7 +29,7 @@ if fading == true then
 end
 ```
 
-i put the first loop right at the start, and the second after the `if auto == true`` loop. shouldn't matter though.
+i put the first loop right at the start, and the second after the `if auto == true` loop. shouldn't matter though.
 
 ### step 2.2
 
