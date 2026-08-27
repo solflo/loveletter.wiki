@@ -1,3 +1,5 @@
+(written @ v1.2.7)
+
 add to `function draw()`, before the text gets displayed (replace outlineColor with one of your choosing, obv). alternatively, use textColor for the outline and white for the text itself.
 
 ```lua
