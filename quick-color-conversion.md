@@ -1,0 +1,1 @@
+well less a hack and more of a tip? löve uses percentage based rgb for some inscrutable reason, but you can just... take the normal rgba values you get from most color pickers and divide each by 255. like so: `dialogueColor = {241/255, 191/255, 204/255}`.
