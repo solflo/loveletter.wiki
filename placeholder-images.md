@@ -2,13 +2,17 @@ displays a blank rectangle with text in places where you call `!debug whatever`,
 
 recommend commenting out all of this before release, just in case.
 
-1- add to `function reset()`:
+## step 1
 
-`debugImg = false`
+add to `function reset()`: `debugImg = false`
 
-2- add to `function parseTags()`:
+## step 2
 
-2.1- after the comments syntax:
+add to `function parseTags()`:
+
+### step 2.1
+
+after the comments syntax:
 
 ```lua
 if tag == "!debug" then
@@ -19,11 +23,15 @@ if tag == "!debug" then
 end
 ```
 
-2.2- under `if tag=="!BG`, when `isHide == true`:
+### step 2.2
+
+under `if tag=="!BG`, when `isHide == true`:
 
 `debugImg = false`
 
-3- add to `function draw()`, before displaying the current image:
+## step 3
+
+add to `function draw()`, before displaying the current image:
 
 ```lua
 if debugImg == true and currentImg == nil then
