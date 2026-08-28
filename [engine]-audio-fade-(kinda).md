@@ -11,7 +11,15 @@ the logic builds off lynn's [setting timers in simple games](https://lynn.github
 
 ## step 1
 
-add to `love.load()`: `T = setmetatable({}, {__index = function() return 0 end})`
+in `love.load()`, add:
+
+`T = setmetatable({}, {__index = function() return 0 end})`
+
+and
+
+`fadeTime = 80`
+
+the latter can kinda go wherever, it's the time it takes to fully fade the audio in frames (game runs at 60 fps).
 
 ## step 2
 
