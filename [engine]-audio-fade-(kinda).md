@@ -103,15 +103,15 @@ if isStop == true and currentMus ~= nil then
 elseif isStop == true and currentMus == nil then
     return
 elseif checkFade == "fade" and currentMus ~= nil then
-        fadeOut = string.match(script[currentLine], "fadeout")
-        fadeIn = string.match(script[currentLine], "fadein")
+    fadeOut = string.match(script[currentLine], "fadeout")
+    fadeIn = string.match(script[currentLine], "fadein")
 
-        fading = true
-        T.fade = 80
-        if fadeOut ~= nil then
-            direction = "out"
-        elseif fadeIn ~= nil then
-            direction = "in"
+    fading = true
+    T.fade = 80
+    if fadeOut ~= nil then
+        direction = "out"
+    elseif fadeIn ~= nil then
+        direction = "in"
     end
 else
     newMusic = string.gsub(script[currentLine], tag .. " ", "") --- removes tag from line
