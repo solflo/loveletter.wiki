@@ -101,7 +101,7 @@ if isStop == true and currentMus ~= nil then
     love.audio.stop(currentMus)
     currentMus = nil
 elseif isStop == true and currentMus == nil then
-                    return
+    return
 elseif checkFade == "fade" and currentMus ~= nil then
         fadeOut = string.match(script[currentLine], "fadeout")
         fadeIn = string.match(script[currentLine], "fadein")
