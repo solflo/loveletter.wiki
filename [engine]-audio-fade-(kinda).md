@@ -13,7 +13,7 @@ the logic builds off lynn's [setting timers in simple games](https://lynn.github
 
 in `love.load()`, add:
 
-`T = setmetatable({}, {__index = function() return 0 end})`
+```luaT = setmetatable({}, {__index = function() return 0 end})`
 
 and
 
