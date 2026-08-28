@@ -8,6 +8,8 @@ as for the itch page itself, i set the embed options to “embed in page” inst
 
 ## my css
 
+of course it goes without saying i'm hopelessly dependent on css variables. edit `--dark` and `--light` at the top and save yourself the time of editing two (2) values.
+
 ```css
 * {
     box-sizing: border-box;
