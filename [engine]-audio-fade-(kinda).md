@@ -13,16 +13,14 @@ the logic builds off lynn's [setting timers in simple games](https://lynn.github
 
 in `love.load()`, add:
 
-```luaT = setmetatable({}, {__index = function() return 0 end})`
-
-and
-
 ```lua
+T = setmetatable({}, {__index = function() return 0 end})
+
 muted = false
 fadeTime = 80 -- how long to fade for, in frames
 ```
 
-i put the former right at the top and the latter under `--- dealing with audio ---`. but it doesn't really matter.
+i put `T` right at the top and the other two under `--- dealing with audio ---`. but it doesn't really matter.
 
 ## step 2
 
