@@ -46,7 +46,7 @@ a {
 
 a:hover {
     color: #fccfe6;
-    /* filter: brightness(3); */ /* this can be a time saver */
+    /* filter: brightness(3); */ /* this can save time deciding a hover color */
 }
 
 /* the canvas *must not* have any border or padding, or mouse coords will be wrong */
