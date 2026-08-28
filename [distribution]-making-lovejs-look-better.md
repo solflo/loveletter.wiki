@@ -46,6 +46,7 @@ a {
 
 a:hover {
     color: #fccfe6;
+    /* filter: brightness(3); */ /* this can be a time saver */
 }
 
 /* the canvas *must not* have any border or padding, or mouse coords will be wrong */
@@ -55,4 +56,5 @@ a:hover {
     border: 0px none;
     visibility: hidden;
 }
+
 ```
