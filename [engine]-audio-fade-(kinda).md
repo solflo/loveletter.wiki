@@ -17,9 +17,12 @@ in `love.load()`, add:
 
 and
 
-`fadeTime = 80`
+```lua
+muted = false
+fadeTime = 80 -- how long to fade for, in frames
+```
 
-the latter can kinda go wherever, it's the time it takes to fully fade the audio in frames (game runs at 60 fps).
+i put the former right at the top and the latter under `--- dealing with audio ---`. but it doesn't really matter.
 
 ## step 2
 
