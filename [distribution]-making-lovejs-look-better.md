@@ -6,6 +6,8 @@ after changing the files, i recommend copying them to another location, because 
 
 as for the itch page itself, i set the embed options to “embed in page” instead of “click to launch on fullscreen”, and make sure the “fullscreen button” option is unchecked since lovejs’ works better and there’s no need for two different fullscreen buttons.
 
+[love note](https://solflo.neocities.org/etc/loveletter/lovenote.html) is also an option, though that's different.
+
 ## my css
 
 of course it goes without saying i'm hopelessly dependent on css variables. edit `--dark` and `--light` at the top and save yourself the time of editing two (2) values.
