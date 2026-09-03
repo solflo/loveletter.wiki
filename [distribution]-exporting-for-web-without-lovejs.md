@@ -2,9 +2,9 @@
 
 you can convert from letter to note by copying `lovenote.js`, `index.html` and `stylesheet.css` into your ll directory. `conf.lua` can be converted into `conf.js` by hand or with the lua script below. any visual customizations you have to do by hand though.
 
-**be aware that letter scripts don't have sprite positioning**. the sprites won't display (until you remove the coordinates [^1]). i _think_ that's the only conflict, but i haven't tested extensively.
+**be aware that letter scripts don't have sprite positioning**. the game won't crash, but positioned sprites won't display (until you remove the coordinates¹). i _think_ that's the only conflict, but i haven't tested extensively.
 
-[^1]: one could, of course, edit the relevant function to make the engine simply ignore the coordinates, perhaps using the way love letter handles it as reference. one could also implement sprite positioning but that'll make one want to implement sprite movement and then it's no longer a cute little toy. if sprite positioning (and particularly movement) are important to your game then don't use note, just stick to letter + lovejs. 
+> [1]: one could, of course, edit the relevant function to make the engine simply ignore the coordinates, perhaps using the way love letter handles it as reference. one could also implement sprite positioning but that'll make one want to implement sprite movement and then it's no longer a cute little toy. if sprite positioning (and particularly movement) are important to your game then don't use note, just stick to letter + lovejs. (btw it seems footnotes don't work on wikis? i promised i used the correct syntax. so i had to do it like this)
 
 ## converting configuration files
 
